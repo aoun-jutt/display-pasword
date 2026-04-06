@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Display or undisplay passwords</title>
+</head>
+<body>
+    <div class="input-box">
+        <input type="password" placeholder="Password" id="password" >
+        <img src="eye-solid-full.svg" id="eyeicon" >
+    </div>
+
+
+
+
+<script>
+    eyeicon.onclick = function () {
+    if (password.type === "password") {
+        password.type = "text";
+        eyeicon.src = "eye-slash-solid-full.svg";
+    } else {
+        password.type = "password";
+        eyeicon.src = "eye-solid-full.svg";
+    }
+};
+
+</script>
+
+
+</body>
+</html>
